@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-11-18T04:29:32.044075297Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-07T03:27:17.019047005Z",
     "templateType": "trip_b",
     "propertyId": "89483348-29b6-46db-9154-50031eb217ad",
     "homepageId": "01a1a481-6d53-727a-ac42-30b7963cab23"
@@ -22,8 +22,8 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전 연락 부탁드립니다.\n※ 베토벤하우스 펜션 입실 시, 카페에서 체크인 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전 연락 부탁드립니다.\n※ 베토벤하우스 펜션 입실 시, 카페에서 체크인 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 선결제\n※ 객실 금액은 기준 인원에 대한 금액으로 기준 인원 초과 시 추가요금이 발생합니다. 예약 시 예약 인원을 꼭 확인해주세요.\n\n[개별바베큐]\n- 이용 객실: 전객실 (추위 대비 가림막 설치)\n- 바베큐 형태: 숯불\n- 제공 구성: 숯, 그릴, 집게, 가위\n- 이용 요금: 숯 그릴: 2~3인 30,000원 / 4인~5인 40,000원 (인원추가 시 인당 20,000원)(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 10분 이내\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[불멍]\n- 이용 객실: 전객실\n- 이용 장소:건물 밖 별도 지정 장소\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능\n※ 외부장작 반입 가능\n\n[부대시설]\n[펜션 이벤트]\n- 가평 베토벤하우스 펜션 이용 고객에게는 카페 이용 할인권을 제공해 드립니다. (상시 운영/자세한 사항은 펜션으로 문의)\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 마트: 차량 20분 거리에 CC할인마트, 조은마트가 있습니다.\n- 펜션 도착 전 마트에서 장을 보고 오시면 이용이 더 편리합니다.\n\n[주차장]\n- 주차장 보유\n\n[픽업]\n- 픽업 종류: 마트픽업\n- 마트명: 가평 CC마트, 가평역 조은마트\n- 픽업시간 - 사전 예약 시 협의\n- 픽업가능정원 : 최대 5인\n※ 픽업 이용 시 펜션 사전 문의 필수 : 입실 1일 전까지 신청\n※ 제공픽업 - 사전 예약 시 협의",
-    "reservationGuide": "",
+    "usageGuide": "[공지사항]\n※ 아침햇살,별헤는밤 객실 실내 불멍 가능합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후 입실 예정이신 경우에는 펜션 측에 반드시 사전 연락 부탁드립니다.\n※ 베토벤하우스 펜션 입실 시, 카페에서 체크인 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 선결제\n※ 객실 금액은 기준 인원에 대한 금액으로 기준 인원 초과 시 추가요금이 발생합니다. 예약 시 예약 인원을 꼭 확인해주세요.\n\n[개별바베큐]\n- 이용 객실: 전객실 (추위 대비 가림막 설치)\n- 바베큐 형태: 숯불\n- 제공 구성: 숯, 그릴, 집게, 가위\n- 이용 요금: 숯 그릴: 2~3인 30,000원 / 4인~5인 40,000원 (인원추가 시 인당 20,000원)(1박기준/현장결제)\n- 신청 시간: 제한없음\n- 준비 소요시간: 10분 이내\n- 이용 시간: 제한없음\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n\n[불멍]\n[야외 불멍장]\n- 이용 객실: 전객실\n- 이용 장소:건물 밖 별도 지정 장소\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능\n※ 외부장작 반입 가능\n\n[실내 불멍장]\n- 이용 객실: 아침햇살,별헤는밤\n- 이용 장소:객실 내 난로\n※ 이용 요금: 장작 2단 30,000원(1박기준/현장결제) 장작 1단 추가 10,000원\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능\n\n[부대시설]\n[펜션 이벤트]\n- 가평 베토벤하우스 펜션 이용 고객에게는 카페 이용 할인권을 제공해 드립니다. (상시 운영/자세한 사항은 펜션으로 문의)\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 마트: 차량 20분 거리에 CC할인마트, 조은마트가 있습니다.\n- 펜션 도착 전 마트에서 장을 보고 오시면 이용이 더 편리합니다.\n\n[주차장]\n- 주차장 보유\n\n[픽업]\n- 픽업 종류: 마트픽업\n- 마트명: 가평 CC마트, 가평역 조은마트\n- 픽업시간 - 사전 예약 시 협의\n- 픽업가능정원 : 최대 5인\n※ 픽업 이용 시 펜션 사전 문의 필수 : 입실 1일 전까지 신청\n※ 제공픽업 - 사전 예약 시 협의",
+    "reservationGuide": "※ 아침햇살,별헤는밤 객실 실내 불멍 가능합니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "navincafe69.kr",
@@ -107,7 +107,7 @@
         "id": "43ec474f-b29a-4e75-855d-76f7c207c501",
         "name": "불멍",
         "description": "",
-        "usageGuide": "- 이용 객실: 전객실\n- 이용 장소:건물 밖 별도 지정 장소\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능\n※ 외부장작 반입 가능",
+        "usageGuide": "[야외 불멍장]\n- 이용 객실: 전객실\n- 이용 장소:건물 밖 별도 지정 장소\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능\n※ 외부장작 반입 가능\n\n[실내 불멍장]\n- 이용 객실: 아침햇살,별헤는밤\n- 이용 장소:객실 내 난로\n※ 이용 요금: 장작 2단 30,000원(1박기준/현장결제) 장작 1단 추가 10,000원\n- 이용 시간:19:00 ~ 22:00\n※ 개인용품 지참 가능",
         "displayOrder": 1,
         "images": [
           {
@@ -382,7 +382,7 @@
   "rooms": [
     {
       "id": "52c83251-f3eb-4d84-81b2-e37ebd2b13dd",
-      "name": "아침햇살",
+      "name": "아침햇살(벽난로)",
       "description": "복층형, 거실1+침대룸(퀸침대1)+주방1+화장실1+개별바비큐\r\n24.00평\r\nTV,개별바비큐,냉장고,드라이기,바디워시,샴푸,세면도구,에어컨,인덕션,전기밥솥,전자레인지,취사시설/도구,침대방,타월,테라스,금연,VOD,욕실용품",
       "roomInfo": "",
       "usageGuide": "복층형 : 1층 거실+주방+화장실 2층 침대룸\r\n\r\n인원추가비용(1박기준)\r\n1인 20,000원(영,유아 포함)\r\n※ 기준인원 외 인원추가비용은 현장결제 부탁드립니다.\r\n\r\n바베큐 비용\r\n숯+그릴 2인~3인 2만원 / 4인 3만원 \r\n가스그릴: 1개당 20,000원",
@@ -456,7 +456,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b4a-96ea-79d0-a02a-db9fc047369b",
+              "id": "01a24e89-824e-7797-93aa-15dd2eb510ec",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/qMalQTADGw18.jpg",
               "sortOrder": 1,
               "description": "",
@@ -466,7 +466,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b4a-96ea-7a8c-ba71-8224023130e4",
+              "id": "01a24e89-824e-7c86-967e-3eb9fb6f7ce0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/uYAv30yPZLwi.jpg",
               "sortOrder": 2,
               "description": "",
@@ -474,7 +474,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7af4-9259-133d2639acbb",
+              "id": "01a24e89-824e-7f9f-be5c-786cd359880d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/nbt7fjCxmwA8.jpg",
               "sortOrder": 3,
               "description": "",
@@ -482,7 +482,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7b1f-be34-8111ca905184",
+              "id": "01a24e89-824f-70ea-ac6b-6ab0095ae598",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/03/05/rOzJl2AfieBQ.jpg",
               "sortOrder": 4,
               "description": "",
@@ -490,7 +490,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7b6c-ae7a-31fe03b55660",
+              "id": "01a24e89-824f-73df-96b1-c6a859b14721",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/03/05/GIL1QVpw9BSg.jpg",
               "sortOrder": 5,
               "description": "",
@@ -498,7 +498,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7be9-8a94-4aa11b1409bb",
+              "id": "01a24e89-824f-75d2-9896-316951bf1008",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/ac2JNroBWRH4.jpg",
               "sortOrder": 6,
               "description": "",
@@ -506,7 +506,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7c24-894e-05cad991051f",
+              "id": "01a24e89-824f-7835-a5de-4840a49a8be8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/24/CR36vAIX9gew.jpg",
               "sortOrder": 7,
               "description": "",
@@ -514,7 +514,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7c8b-a5c6-796fbef1d42f",
+              "id": "01a24e89-824f-7cb1-a1c9-f3d001caf0be",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/TLQgtumPEd0p.jpg",
               "sortOrder": 8,
               "description": "",
@@ -522,7 +522,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-96ea-7d74-a35f-619b3cd30c79",
+              "id": "01a24e89-8250-7058-9e25-7912285e6edc",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/24/uY9pVBnmXeDk.jpg",
               "sortOrder": 9,
               "description": "",
@@ -692,7 +692,7 @@
     },
     {
       "id": "a28371b3-2c21-42f0-82a9-08f6e0f52c41",
-      "name": "별헤는밤(독채)",
+      "name": "별헤는밤(독채/벽난로)",
       "description": "독채형+복층형, 거실1+온돌룸(퀸침대1,침구세트1)+주방1+화장실1+개별바비큐\r\n15.00평\r\nTV,개별바비큐,냉장고,드라이기,바디워시,샴푸,세면도구,에어컨,인덕션,전기밥솥,전자레인지,취사시설/도구,침대방,타월,테라스,금연,VOD,욕실용품",
       "roomInfo": "",
       "usageGuide": "복층형 : 1층 거실(침대)+주방+화장실 2층 온돌룸\r\n\r\n인원추가비용(1박기준)\r\n1인 20,000원(영,유아 포함)\r\n※ 기준인원 외 인원추가비용은 현장결제 부탁드립니다.\r\n\r\n바베큐 비용\r\n숯+그릴 2인~3인 2만원 / 4인 3만원 \r\n가스그릴: 1개당 20,000원",
@@ -768,7 +768,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b4a-99cf-7bfd-b61e-dffd04eb3903",
+              "id": "01a24e89-815c-7787-8cec-2e22f1c6218a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/03/05/5K0NBliQpcYV.jpg",
               "sortOrder": 1,
               "description": "",
@@ -778,7 +778,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b4a-99d0-703f-9b1c-8bacd1d19154",
+              "id": "01a24e89-815e-7765-b716-a46e887ba647",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/qZv6YA8w5Cmu.jpg",
               "sortOrder": 2,
               "description": "",
@@ -786,7 +786,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-7093-9f09-82cee7a45830",
+              "id": "01a24e89-815e-79e5-abe4-361f8c23c475",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/03/05/LwlyUZKX0Q5a.jpg",
               "sortOrder": 3,
               "description": "",
@@ -794,7 +794,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-714b-b786-fa26a27189ae",
+              "id": "01a24e89-815e-7eb1-9915-8c01cabbd5b5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/03/05/tLaeFdB0wZxl.jpg",
               "sortOrder": 4,
               "description": "",
@@ -802,7 +802,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-717d-90c4-15775115a9d7",
+              "id": "01a24e89-815f-7022-8a35-ded7a48b6427",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/lMUfR8WFNhYK.jpg",
               "sortOrder": 5,
               "description": "",
@@ -810,7 +810,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-720d-b025-6f7c8a7559f5",
+              "id": "01a24e89-815f-727f-ad47-61143f655c23",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/1dyHIjh52FRz.jpg",
               "sortOrder": 6,
               "description": "",
@@ -818,7 +818,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-726b-b1a6-28b9470778d3",
+              "id": "01a24e89-815f-75ea-83b1-0fb4b77cf363",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/01/19/JuQDB06OxqyA.jpg",
               "sortOrder": 7,
               "description": "",
@@ -826,7 +826,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b4a-99d0-729a-8955-86551c8f0df9",
+              "id": "01a24e89-815f-784d-b23a-72b5c71c10d1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/24/nXhNfgU9rjlq.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1850,7 +1850,6 @@
       "roomtypes": [
         {
           "id": "52c83251-f3eb-4d84-81b2-e37ebd2b13dd",
-          "name": "아침햇살",
           "images": [
             {
               "id": "01a1a481-a5fc-7870-87ac-77f4b63dad61",
@@ -2011,7 +2010,6 @@
         },
         {
           "id": "9dae7842-a434-48b2-acdc-7beca55a3246",
-          "name": "달빛정원",
           "images": [
             {
               "id": "01a1a481-a732-74e7-846d-bd678d2fc07a",
@@ -2172,7 +2170,6 @@
         },
         {
           "id": "a28371b3-2c21-42f0-82a9-08f6e0f52c41",
-          "name": "별헤는밤(독채)",
           "images": [
             {
               "id": "01a1a481-a852-724c-b20c-430b5537a97e",
@@ -2324,7 +2321,6 @@
         },
         {
           "id": "840d885b-54fe-4661-abcd-512627ea940e",
-          "name": "구름산책",
           "images": [
             {
               "id": "01a1a498-cf86-704e-a4d3-2d53484cf55c",
